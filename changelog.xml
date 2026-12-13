@@ -6,6 +6,30 @@
     <description>What changed in each release of Heracles Records.</description>
     <language>en</language>
     <item>
+      <title>Heracles Records 1.6.3</title>
+      <link>https://heraclesrecords.com/changelog/#1.6.3</link>
+      <guid isPermaLink="false">heracles-records-1.6.3</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;The sidebar marks what is new since you last looked, and a step’s note is shown in full wherever the workout is.&lt;/p&gt;
+&lt;h3 id=&quot;whats-new&quot;&gt;What’s new&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Dots for what is new&lt;/strong&gt; - a new session puts a dot on its sport’s screen in the sidebar (on Activities when its sport has no screen there), a new personal record on Personal Records, and a new place on Where you’ve been. Opening the screen clears it, and opening Activities clears every session’s.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A step’s note, in full&lt;/strong&gt; - the Calendar, the plan reader, the Training Library and the workout view show each step’s note under its figures. A strength exercise or HYROX station with a note of its own shows it in the COROS app too.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;changed&quot;&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Every language reads as its own sports apps write it, not word for word from the English: shorter labels, plainer sentences, one word for one thing throughout.&lt;/li&gt;
+&lt;li&gt;The sign-in screen names the app Heracles Records for COROS, with its new line: “From labour to legend.”&lt;/li&gt;
+&lt;li&gt;The watch shows only a step’s name, so Mentor puts the one cue that matters during a step into the name, and adds a note to a movement it names in its own words.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;fixed&quot;&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;A COROS strength movement is named as COROS’s own app names it: Decline Weighted Crunch no longer reads “Lower Oblique Load Roll” in the exercise picker, and a search for it finds it. The lying glute bridge counts in Heracles Training Load like a bridge instead of being left out as a stretch.&lt;/li&gt;
+&lt;li&gt;What you have seen on the Timeline or the Twelve Labours on one computer is no longer still new on the other: the other computer clears it as soon as sync brings it, rather than at its next start, and closing the app right after looking no longer keeps it from going out.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    <item>
       <title>Heracles Records 1.6.2</title>
       <link>https://heraclesrecords.com/changelog/#1.6.2</link>
       <guid isPermaLink="false">heracles-records-1.6.2</guid>
