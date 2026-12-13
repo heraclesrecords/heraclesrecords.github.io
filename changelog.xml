@@ -6,6 +6,18 @@
     <description>What changed in each release of Heracles Records.</description>
     <language>en</language>
     <item>
+      <title>Heracles Records 1.6.4</title>
+      <link>https://heraclesrecords.com/changelog/#1.6.4</link>
+      <guid isPermaLink="false">heracles-records-1.6.4</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&lt;p&gt;Heracles Records comes to the Mac desktop, in nine widgets.&lt;/p&gt;
+&lt;h3 id=&quot;whats-new&quot;&gt;What’s new&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Widgets on the Mac&lt;/strong&gt; - nine widgets for the desktop and Notification Centre, on macOS 14 or later: Readiness, Sleep, Coming up, This week, Training, Latest session, Labours, Running fitness and VO2 max. Training adds up the last 7, 30 or 365 days of every sport or of one, and Latest session shows your newest session of any sport or of the one you choose, with its route on a map or, for strength, the muscles it worked; choose with Edit Widget. They show what the app last read from COROS and change when it reads again.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    <item>
       <title>Heracles Records 1.6.3</title>
       <link>https://heraclesrecords.com/changelog/#1.6.3</link>
       <guid isPermaLink="false">heracles-records-1.6.3</guid>
